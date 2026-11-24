@@ -129,5 +129,6 @@
       "terminalScrollbar": "#c5c9cd",
       "terminalScrollbarHover": "#b8bdc1"
     }
-  }
+  },
+  "css": "/* One size for chat messages and the composer. Change only this line. */\n:root {\n  --chat-text-size: 0.9375rem; /* 93.75% of Interface size */\n  --font-size-prompt: var(--chat-text-size) !important;\n}\n\n/* Chat messages: own size and font (Halyard Text). Interface font stays as set in Settings. */\n.chat-markdown {\n  font-size: var(--chat-text-size);\n  font-family: \"Halyard Text\", var(--font-sans);\n}\n"
 }
