@@ -2,8 +2,8 @@
   "manifestVersion": 2,
   "id": "kohra",
   "name": "Kohra",
-  "version": "0.1.0",
-  "description": "Cool fog-grey surfaces with slightly warm text — Kohra app and terminal themes for Orca.",
+  "version": "0.2.0",
+  "description": "Cool fog-grey surfaces with slightly warm text — Kohra (dark) and Kohra Daybreak (light) app and terminal themes for Orca.",
   "author": {
     "name": "Sudaksh Soti",
     "url": "https://www.sudaksh.io/projects/kohra"
@@ -21,6 +21,11 @@
         "id": "kohra",
         "title": "Kohra",
         "path": "themes/orca/kohra.json"
+      },
+      {
+        "id": "kohra-daybreak",
+        "title": "Kohra Daybreak",
+        "path": "themes/orca/kohra-daybreak.json"
       }
     ],
     "terminalThemes": [
@@ -28,6 +33,11 @@
         "id": "kohra",
         "title": "Kohra",
         "path": "themes/orca/kohra-terminal.json"
+      },
+      {
+        "id": "kohra-daybreak",
+        "title": "Kohra Daybreak",
+        "path": "themes/orca/kohra-daybreak-terminal.json"
       }
     ]
   }

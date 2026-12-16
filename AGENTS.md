@@ -77,9 +77,11 @@ themes/kohra.sublime-color-scheme      Sublime Text colour scheme (relaxed JSON;
 themes/kohra.sublime-theme             Sublime Text UI theme (chrome — tabs, sidebar, status bar, popups). Scaffolded from ayu-mirage; references PNG icons under kohra-assets/. Texture paths resolve via the `Packages/Kohra/` install symlink
 themes/kohra-t3code.json               T3 Code theme (one file, Night as `colors`, Daybreak as `variants.light`). Install: `cp themes/kohra-t3code.json ~/.t3/userdata/themes/kohra.json`, then pick Kohra in T3 settings
 themes/kohra-cmux.jsonc                cmux port (JSONC). Keeps the full cmux template scaffold with only the colour-relevant keys active — app.appearance, workspaceColors, sidebarAppearance, browser.theme — and every other section left commented so it falls back to what is saved in cmux Settings. Colours mirror the Ghostty terminal palette. Install: `cp themes/kohra-cmux.jsonc ~/.config/cmux/cmux.json`
-themes/orca/kohra.json                 Orca app theme (strict JSON, <= 16 KiB). Maps Kohra's neutral surfaces, warm text, chat, diff, git decorations and syntax tokenColors to Orca's plugin theme tokens
-themes/orca/kohra-terminal.json        Orca terminal ANSI palette (strict JSON). Exact 16-colour + cursor/selection mirror of `themes/kohra-ghostty`
-orca-plugin.json                       Orca content-only (`execution: "data"`) plugin manifest registering both the Kohra app theme and terminal theme
+themes/orca/kohra.json                 Orca dark app theme (strict JSON, <= 16 KiB). Maps Kohra's neutral surfaces, warm text, chat, diff, git decorations and syntax tokenColors to Orca's plugin theme tokens
+themes/orca/kohra-terminal.json        Orca dark terminal ANSI palette (strict JSON). Exact 16-colour + cursor/selection mirror of `themes/kohra-ghostty`
+themes/orca/kohra-daybreak.json        Orca light app theme (strict JSON, <= 16 KiB). Maps the Daybreak palette (cool fog surfaces, warm text, L 0.520 hue bucket) to Orca's plugin theme tokens
+themes/orca/kohra-daybreak-terminal.json Orca light terminal ANSI palette (strict JSON). Daybreak `#edeff1` ground, L 0.520 normal hues, L 0.455 bright hues
+orca-plugin.json                       Orca content-only (`execution: "data"`) plugin manifest registering both dark (Kohra) and light (Kohra Daybreak) app and terminal themes
 themes/kohra-assets/                   PNG icon set used by kohra.sublime-theme (arrows, close glyph, dirty dot, folder, fold). Lifted verbatim from ayu (MIT, see NOTICE)
 assets/kohra-zed.png                   Screenshot of the Zed port, used by README.md
 sample/showcase.ts                     Sample file for eyeballing syntax coverage

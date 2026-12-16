@@ -29,7 +29,7 @@ Eight implementations track the same Paper source of truth.
 | Sublime Text | `themes/kohra.sublime-color-scheme` + `themes/kohra.sublime-theme` (+ assets) |
 | cmux         | `themes/kohra-cmux.jsonc`                                                     |
 | T3 Code      | `themes/kohra-t3code.json` (Night, plus Daybreak as the light variant)        |
-| Orca         | `orca-plugin.json` + `themes/orca/kohra.json` + `themes/orca/kohra-terminal.json` |
+| Orca         | `orca-plugin.json` + `themes/orca/kohra.json` + `themes/orca/kohra-terminal.json` (Night, plus Daybreak as the light variant) |
 
 ## Install
 
@@ -47,7 +47,7 @@ cmux: `cp themes/kohra-cmux.jsonc ~/.config/cmux/cmux.json`.
 
 Sublime Text: symlink the `themes/` folder as a package at `Packages/Kohra` (the chrome theme references its icon assets by relative path), then pick **Kohra** from both `UI: Select Color Scheme` and `UI: Select Theme`.
 
-Orca: run `orca plugin install ~/dev/kohra` (content-only plugin, no approval needed), then pick **Kohra** for both the app theme and terminal theme in Settings → Appearance.
+Orca: run `orca plugin install ~/dev/kohra` (content-only plugin, no approval needed), then pick **Kohra** (dark) / **Kohra Daybreak** (light) for the app and terminal themes in Settings → Appearance.
 
 ## What this is not
 
