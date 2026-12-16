@@ -1,0 +1,34 @@
+{
+  "manifestVersion": 2,
+  "id": "kohra",
+  "name": "Kohra",
+  "version": "0.1.0",
+  "description": "Cool fog-grey surfaces with slightly warm text — Kohra app and terminal themes for Orca.",
+  "author": {
+    "name": "Sudaksh Soti",
+    "url": "https://www.sudaksh.io/projects/kohra"
+  },
+  "repository": "https://github.com/sudakshsoti/kohra",
+  "license": "MIT",
+  "homepage": "https://www.sudaksh.io/projects/kohra",
+  "engines": {
+    "orca": ">=1.4.246"
+  },
+  "execution": "data",
+  "contributes": {
+    "themes": [
+      {
+        "id": "kohra",
+        "title": "Kohra",
+        "path": "themes/orca/kohra.json"
+      }
+    ],
+    "terminalThemes": [
+      {
+        "id": "kohra",
+        "title": "Kohra",
+        "path": "themes/orca/kohra-terminal.json"
+      }
+    ]
+  }
+}
