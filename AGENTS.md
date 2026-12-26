@@ -12,7 +12,7 @@ Since 2026-11-08 the design source is Paper file `01M6VVHS31B3BBZ1ZY4ZSFBYFS`. M
 
 - **`Kohra · final` page:** shipped editor palette (neutral ramp, hue buckets, chrome/state tokens, terminal, each swatch with hex, OKLCH, and WCAG ratio against `neutral/bg-editor`). Read this for editor ports.
 - **Page 1:** Obsidian Night/Daybreak working frames and approved `Night · fixed` / `Daybreak · fixed` artboards (recorded in [handoff/2026-11-08-obsidian-colour-review-fixes.md](handoff/2026-11-08-obsidian-colour-review-fixes.md)).
-- **Workflow:** colour decisions are made in OKLCH. Never change a hex value speculatively — only when explicitly told the new value or when conforming a token to its bucket.
+- **Workflow:** colour decisions are made in OKLCH. Paper is the colour source of truth; prefer making palette changes there, and flag any direct hex edit.
 - **MCP access:** Paper MCP server (`get_basic_info`, `get_children`, `get_jsx` for reads; `write_html`, `update_styles` for writes).
 - **Figma is retired** (stale since 2026-08-24). Do not read Figma files as authoritative.
 
@@ -34,7 +34,6 @@ Every token belongs to one OKLCH bucket with locked (L, C) where only hue varies
 
 ## Rules
 
-- Never change colour values speculatively. Only update a token when explicitly told the new value, or when re-running `.scripts/apply_kohra.py` with an explicit mapping change.
 - All colour values go into the JSON as hex. Convert from OKLCH only when explicitly asked.
 - Do not add new token entries to the VS Code theme — Tokyo Night's scope coverage is sufficient. Adding tokens to the Paper palette is fine when the design requires it.
 - Do not modify `package.json` publisher, name, or version unless asked.
