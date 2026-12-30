@@ -1,0 +1,16 @@
+{
+  "$schema": "https://t3.codes/schema/t3.json",
+  "scripts": [
+    {
+      "name": "Apply Theme Map",
+      "command": "python3 .scripts/apply_kohra.py",
+      "icon": "build"
+    },
+    {
+      "name": "Cleanup",
+      "command": "find . -type d -name __pycache__ -prune -exec rm -rf {} +",
+      "icon": "configure",
+      "runOnSettle": true
+    }
+  ]
+}
